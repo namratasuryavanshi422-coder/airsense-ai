@@ -1,0 +1,6 @@
+{
+  "name": "AirSense AI",
+  "description": "Real-time air quality intelligence platform featuring AI-powered environmental insights, interactive maps, predictive forecasting, health advisories, and city comparisons.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
